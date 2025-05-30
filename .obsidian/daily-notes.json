@@ -1,0 +1,6 @@
+{
+  "folder": "developement/devlogs",
+  "format": "\\e\\n\\t\\r\\y\\-YYYY-MM-DD",
+  "template": "developement/templates/devlogs",
+  "autorun": true
+}
