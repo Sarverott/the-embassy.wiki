@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"49dbf8caadfe67fd","type":"file","file":"README.md","x":-1120,"y":-920,"width":400,"height":400},
+		{"id":"07fde20fbb011578","type":"file","file":"how-to-contrib/READ_IT.md","x":-1120,"y":-420,"width":400,"height":580},
+		{"id":"27f4ee98c4242923","x":-600,"y":-920,"width":600,"height":560,"type":"file","file":"how-to-contrib/contribscheme.canvas"}
+	],
+	"edges":[]
+}

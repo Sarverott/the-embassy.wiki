@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"eb33d34ed4609d37","type":"group","x":-1240,"y":120,"width":1260,"height":580,"label":"datasources indexes"},
+		{"id":"9ffda20d3e8c8080","type":"file","file":"how-to-contrib/READ_IT.md","x":-1320,"y":-640,"width":400,"height":644},
+		{"id":"803adf8d0c191ab1","type":"file","file":"developement/todo_list.md","x":-840,"y":-640,"width":400,"height":644},
+		{"id":"6a597d7a778be8c9","type":"file","file":"developement/done_list.md","x":-340,"y":-640,"width":400,"height":644},
+		{"id":"0391c2b9ecc4a19c","type":"file","file":"developement/revision_list.md","x":200,"y":-640,"width":400,"height":644},
+		{"id":"e6bbd8760d105f05","type":"file","file":"developement/changelog.md","x":200,"y":160,"width":400,"height":580},
+		{"id":"f8d14eff1521eb67","type":"file","file":"developement/scrapnotes/scrapnotes_index.md","x":-800,"y":160,"width":400,"height":500},
+		{"id":"a776824f4e65cf23","type":"file","file":"developement/articles/articles_index.md","x":-1220,"y":160,"width":380,"height":500},
+		{"id":"a9c0d1e3000bc3bd","x":-360,"y":160,"width":360,"height":500,"type":"file","file":"developement/issues_raport.md"}
+	],
+	"edges":[
+		{"id":"9efc3db96cbe52f4","fromNode":"9ffda20d3e8c8080","fromSide":"right","toNode":"803adf8d0c191ab1","toSide":"left"},
+		{"id":"3aa29e894e1ceedb","fromNode":"803adf8d0c191ab1","fromSide":"right","toNode":"6a597d7a778be8c9","toSide":"left"},
+		{"id":"e68c2fe7a2eb79c4","fromNode":"6a597d7a778be8c9","fromSide":"right","toNode":"0391c2b9ecc4a19c","toSide":"left"},
+		{"id":"cc2566f0e5754094","fromNode":"0391c2b9ecc4a19c","fromSide":"bottom","toNode":"e6bbd8760d105f05","toSide":"top"}
+	]
+}
